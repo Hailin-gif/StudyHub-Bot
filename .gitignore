@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Database and private data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Local backups
+bot_v*.py
+GitHub_Release/
+
+# Digital products
+products/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
